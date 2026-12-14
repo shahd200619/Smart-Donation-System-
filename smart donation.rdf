@@ -1,0 +1,691 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/"
+     xml:base="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:untitled-ontology-6="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#creatdonation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#creatdonation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#forneed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#forneed">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hascategory -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hascategory">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hascondition -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hascondition">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hasrequest -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hasrequest">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hasurgency -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hasurgency">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#urgencylevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#matchesneed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#matchesneed">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#neededcategory -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#neededcategory">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#publishesneed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#publishesneed">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#receivedby -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#receivedby">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#requestsdonation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#requestsdonation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#submittedby -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#submittedby">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationcity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationcity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationdescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationdescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationlocation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationlocation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationquantity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationquantity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationtitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationtitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needcity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needcity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needdeadline -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needdeadline">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needdescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needdescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needlocation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needlocation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needtitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needtitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#quantityfulfilled -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#quantityfulfilled">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#quantityneeded -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#quantityneeded">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#requestedquantity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#requestedquantity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#requeststatus -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#requeststatus">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#user"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#urgencylevel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#urgencylevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#user -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#user"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#babyproducts -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#babyproducts">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#books -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#books">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#clothing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#clothing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#critical -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#critical">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#urgencylevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+        <untitled-ontology-6:hascategory rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#clothing"/>
+        <untitled-ontology-6:hascondition rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#good"/>
+        <untitled-ontology-6:hasrequest rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#request_1"/>
+        <untitled-ontology-6:donationcity>cairo</untitled-ontology-6:donationcity>
+        <untitled-ontology-6:donationdescription>winter coats in good condition</untitled-ontology-6:donationdescription>
+        <untitled-ontology-6:donationlocation>nasr city</untitled-ontology-6:donationlocation>
+        <untitled-ontology-6:donationquantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</untitled-ontology-6:donationquantity>
+        <untitled-ontology-6:donationtitle>winter coats</untitled-ontology-6:donationtitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor"/>
+        <untitled-ontology-6:creatdonation rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#electronics -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#electronics">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#foodsupplies -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#foodsupplies">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#furniture -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#furniture">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#good -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#good">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#high -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#high">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#urgencylevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#householditems -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#householditems">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#likenew -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#likenew">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#medicalsupplies -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#medicalsupplies">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#moderate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#moderate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#urgencylevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+        <untitled-ontology-6:hasurgency rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#high"/>
+        <untitled-ontology-6:neededcategory rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#clothing"/>
+        <untitled-ontology-6:needcity>cairo</untitled-ontology-6:needcity>
+        <untitled-ontology-6:needdeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-20T10:00:00</untitled-ontology-6:needdeadline>
+        <untitled-ontology-6:needdescription>blankets for families</untitled-ontology-6:needdescription>
+        <untitled-ontology-6:needlocation>old cairo</untitled-ontology-6:needlocation>
+        <untitled-ontology-6:needtitle>winter coats</untitled-ontology-6:needtitle>
+        <untitled-ontology-6:quantityfulfilled rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</untitled-ontology-6:quantityfulfilled>
+        <untitled-ontology-6:quantityneeded rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</untitled-ontology-6:quantityneeded>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#new -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#new">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization"/>
+        <untitled-ontology-6:publishesneed rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#request_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#request_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationrequest"/>
+        <untitled-ontology-6:forneed rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need_1"/>
+        <untitled-ontology-6:receivedby rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#organization_1"/>
+        <untitled-ontology-6:requestsdonation rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation_1"/>
+        <untitled-ontology-6:submittedby rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donor_1"/>
+        <untitled-ontology-6:requestedquantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</untitled-ontology-6:requestedquantity>
+        <untitled-ontology-6:requeststatus>pending</untitled-ontology-6:requeststatus>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#schoolsupplies -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#schoolsupplies">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#toys -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#toys">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#usedfair -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#usedfair">
+        <rdf:type rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#itemcondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/n">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/city">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>DonationNeedMatchingRule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donation"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#need"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/n"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#hascategory"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/d"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/c"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#neededcategory"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/n"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/c"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#donationcity"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/d"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/city"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#needcity"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/n"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/city"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6#matchesneed"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/d"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/loq/ontologies/2026/11/untitled-ontology-6/n"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
